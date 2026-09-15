@@ -14,7 +14,7 @@
 
   <meta charset="utf-8">
   <meta name="description"
-        content="">
+        content="{{ page.abstract | strip_html | strip_newlines | truncate: 160 }}">
   <meta name="keywords" content="">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }}</title>
@@ -73,7 +73,8 @@
           <div class="is-size-5 publication-authors">
             {% for author in page.authors %}
               <span class="author-block">
-              {% if author.link %}<a href="{{ author.link }}">{% endif %}{{ author.name }}{% if author.link %}</a>{% endif %} {% if author.affiliation %}<sup>{{ author.affiliation }}</sup>{% endif %}
+              {% if author.link %}<a href="{{ author.link }}">{% endif %}{{ author.name }}{% if author.link %}</a>{% endif %}
+              {% if author.equal or author.affiliation %}<sup>{% if author.equal %}*{% endif %}{% if author.affiliation %}{{ author.affiliation }}{% endif %}</sup>{% endif %}
               </span>
             {% endfor %}
           </div>
@@ -89,6 +90,20 @@
               {% assign idx = idx | plus: 1 %}
             {% endfor %}
           </div>
+          {% endif %}
+
+          {% assign has_equal_contribution = false %}
+          {% for author in page.authors %}
+            {% if author.equal %}{% assign has_equal_contribution = true %}{% endif %}
+          {% endfor %}
+          {% if has_equal_contribution and page.equal_contribution_note %}
+          <div class="publication-equal-contribution">
+            <sup>*</sup> {{ page.equal_contribution_note }}
+          </div>
+          {% endif %}
+
+          {% if page.venue %}
+          <div class="is-size-5 publication-venue">{{ page.venue }}</div>
           {% endif %}
 
           <div class="column has-text-centered">
