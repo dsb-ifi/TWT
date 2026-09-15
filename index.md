@@ -37,8 +37,8 @@ equal_contribution_note: Equal contribution.
 
 paper: https://openreview.net/forum?id=GkVIVRiwkE
 #video: https://www.youtube.com/@UniOslo
-code: "{{ site.github.repository_url }}" # in case you want to use the same repo where the gh-pages is (the most common setup)
-# code: https://github.com/dsb-ifi # in case you want to hard-code the repo
+# code: "{{ site.github.repository_url }}" # in case you want to use the same repo where the gh-pages is (the most common setup)
+code: https://github.com/dsb-ifi/TWT # in case you want to hard-code the repo
 # data: https://huggingface.co/docs/
 
 abstract: Recent findings indicate that Vision Transformers settle into locally similar computational phases, implying a level of depthwise computational redundancy. However, existing methods to exploit this redundancy either fail to reduce inference compute or severely degrade model expressivity. In this work, we formalise a unified view of block redundancy that decouples the geometry from specific surrogate interventions. We then introduce Transformer-Within-Transformer (TWT), a post-hoc method that fuses contiguous groups of redundant layers into a single learned surrogate layer. TWT reduces parameter count and inference compute while remaining competitive with original models using half the depth on natural images, and in several downstream histopathology settings, TWT matches or even improves on the original baseline.
