@@ -7,13 +7,22 @@ TWT identifies contiguous computational phases in a Vision Transformer, selects 
 
 ## Histopathology
 
-See [`histopathology/README.md`](histopathology/README.md) for the full histopathology pipeline.
+See [`histopathology/README.md`](histopathology/README.md) for the histopathology pipeline.
 
 ## Natural Images
 
-See [`natural_images/README.md`](natural_images/README.md) for the full ImageNet pipeline.
+See [`natural_images/README.md`](natural_images/README.md) for the ImageNet pipeline.
 
 ## Citation
 
 Please cite the accompanying BMVC 2026 paper. A machine-readable citation is provided in `CITATION.cff`.
 
+```
+@inproceedings{tomar2026smaller,
+  title     = {A Smaller Transformer in Your Transformer},
+  author    = {Tomar, Dhananjay and Aasan, Marius and Kleppe, Andreas and Ram{\'{i}}rez Rivera, Ad{\'{i}}n},
+  booktitle = {British Machine Vision Conference},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2609.20100}
+}
+```

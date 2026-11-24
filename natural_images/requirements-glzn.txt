@@ -1,0 +1,1 @@
+glzn @ git+ssh://git@github.com/dsb-ifi/glzn.git@2ba24f45badd2fa1766948c973af45e3eeea3d80

@@ -38,3 +38,6 @@ wandb/
 *.jpg
 *.jpeg
 *.pdf
+
+# Local reference material
+/refs/
